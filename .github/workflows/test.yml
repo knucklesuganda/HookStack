@@ -2,8 +2,7 @@ name: Test Suite
 
 on:
   workflow_dispatch:
-  # push:
-  # pull_request:
+  pull_request:
 
 env:
   FOUNDRY_PROFILE: ci
